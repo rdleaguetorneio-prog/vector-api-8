@@ -1,0 +1,14 @@
+{
+  "name": "vector-api-pro-max",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "formidable": "^2.1.1",
+    "potrace": "^2.1.8",
+    "jimp": "^0.22.12"
+  }
+}
